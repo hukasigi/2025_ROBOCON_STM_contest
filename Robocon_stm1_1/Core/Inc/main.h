@@ -87,12 +87,12 @@ void Error_Handler(void);
 #define SWDIO_GPIO_Port GPIOA
 #define SWCLK_Pin GPIO_PIN_14
 #define SWCLK_GPIO_Port GPIOA
-#define DIR3_Pin GPIO_PIN_3
-#define DIR3_GPIO_Port GPIOB
 #define DIR5_Pin GPIO_PIN_4
 #define DIR5_GPIO_Port GPIOB
 #define PWM6_Pin GPIO_PIN_5
 #define PWM6_GPIO_Port GPIOB
+#define DIR3_Pin GPIO_PIN_6
+#define DIR3_GPIO_Port GPIOB
 #define DIR6_Pin GPIO_PIN_7
 #define DIR6_GPIO_Port GPIOB
 
